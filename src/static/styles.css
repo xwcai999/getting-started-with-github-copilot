@@ -142,3 +142,29 @@ footer {
   padding: 20px;
   color: #666;
 }
+/* Participants list on activity cards */
+.participants-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+
+.participants-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #d32f2f;
+  font-size: 1.1em;
+  cursor: pointer;
+  padding: 0 6px;
+}
+
+.delete-btn:hover {
+  color: #9a0007;
+}
